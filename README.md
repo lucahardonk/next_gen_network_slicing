@@ -4,7 +4,7 @@ This project includes a complete Mininet + Ryu + Python-based system for dynamic
 
 ## 🚀 How to Run the System
 
-You will need **4 terminals** open to run the full system. Follow these steps in order:
+You will need **3 terminals** open to run the full system. Follow these steps in order:
 
 ### 🔹 Terminal 1 – Launch Mininet
 ```bash
@@ -27,12 +27,12 @@ This handles flow slicing, tunnel setup, and dynamic path installation.
 
 ---
 
-### 🧠 (Optional) Terminal 3 – Run Flow Allocator
+### 🧠 Terminal 3 – Run Flow Allocator
 ```bash
 python3 main.py
 ```
 
-This CLI tool lets you allocate flows dynamically using shortest paths or other algorithms.
+This CLI tool lets you allocate flows dynamically using our custom logic.
 
 ---
 
