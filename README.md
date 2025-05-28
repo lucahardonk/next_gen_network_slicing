@@ -48,19 +48,19 @@ This CLI tool lets you allocate flows dynamically using our custom logic.
 ---
 
 
-## Manual Testing 
+# Manual Testing 
 given for example this allocated flow "h1,s1,s4,s2,h2,8,1,5002"
 
-# On h2 (server):
+## On h2 (server):
 h2 iperf -s -p 5002 &
 
-# On h1 (client):
+## On h1 (client):
 h1 iperf -c 10.0.0.2 -p 5002 -t 10
 
-# On h1 (server):
+## On h1 (server):
 h1 iperf -s -p 5002 &
 
-# On h2 (client):
+## On h2 (client):
 h2 iperf -c 10.0.0.1 -p 5002 -t 10
 
 
