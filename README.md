@@ -1,6 +1,8 @@
 # Next-Gen Network Slicing
 
-![Network allocation poster: six hosts connected to six meshed switches, with an example TCP slice highlighted](network-allocation-poster.png)
+![Network allocation poster: six hosts connected to six meshed switches, with an example TCP slice highlighted](network_allocation_poster.png)
+
+
 
 **Dynamic TCP flow allocation in a software-defined network.** Built for the Università di Trento Next Generation Networks course (2024/25), this Python project uses Mininet, Open vSwitch, Ryu, and OpenFlow 1.3 to show how a controller can steer selected traffic along an explicit path and how an allocator can track the capacity left on that path.
 
